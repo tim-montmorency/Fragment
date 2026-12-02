@@ -1,6 +1,15 @@
 {
   "fragments": [
     {
+      "nom": "chart-js",
+      "titre": "Chart.js",
+      "tags": [
+        "web3",
+        "chart.js"
+      ],
+      "modifie": "2026-12-02"
+    },
+    {
       "nom": "model-viewer",
       "titre": "<model-viewer>",
       "tags": [
