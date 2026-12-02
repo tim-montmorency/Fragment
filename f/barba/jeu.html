@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barba</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-barba="wrapper">
+
+  <!-- HORS du conteneur : reste en place d'une page à l'autre -->
+  <header>
+    <nav>
+      <a href="index.html" data-lien="accueil">Accueil</a>
+      <a href="jeu.html" data-lien="jeu" class="actif">Le jeu</a>
+    </nav>
+    <button id="bouton-son">▶ Musique</button>
+    <span id="temps">0:00</span>
+    <audio id="musique" src="/Fragment/assets/melodyayresgriffiths-medieval-folk-loop-instrumental-flute-guitar-piano-148606.mp3" loop></audio>
+  </header>
+
+  <!-- LE conteneur : seul ce bloc est remplacé -->
+  <main data-barba="container" data-barba-namespace="jeu">
+    <h1>Le jeu</h1>
+    <p>Seul le contenu du <code>&lt;main&gt;</code> a changé.</p>
+    <p>Le header, le bouton et la balise <code>&lt;audio&gt;</code> sont restés en place.</p>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@barba/core@2.10.3/dist/barba.umd.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

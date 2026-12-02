@@ -1,6 +1,16 @@
 {
   "fragments": [
     {
+      "nom": "barba",
+      "titre": "Barba",
+      "tags": [
+        "web3",
+        "barba",
+        "gsap"
+      ],
+      "modifie": "2026-12-02"
+    },
+    {
       "nom": "chart-js",
       "titre": "Chart.js",
       "tags": [
