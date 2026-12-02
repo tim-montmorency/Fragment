@@ -1,6 +1,15 @@
 {
   "fragments": [
     {
+      "nom": "model-viewer",
+      "titre": "<model-viewer>",
+      "tags": [
+        "web3",
+        "model-viewer"
+      ],
+      "modifie": "2026-12-02"
+    },
+    {
       "nom": "localstorage",
       "titre": "Localstorage",
       "tags": [
