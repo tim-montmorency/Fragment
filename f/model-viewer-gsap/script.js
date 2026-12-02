@@ -12,7 +12,7 @@ gsap.to(camera, {
   scrollTrigger: {
     trigger: "main",
     start: "top top",
-    // end: "+=1000",
+    end: "+=1000",
     pin: true,
     scrub: true,
   },
