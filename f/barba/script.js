@@ -34,7 +34,7 @@ barba.init({
         });
       },
 
-      // 3. Mettre à jour le lien actif de la navbar
+      // 3. Met à jour le lien actif de la navbar ;)
       after(data) {
         document.querySelectorAll("nav a").forEach((lien) => {
           lien.classList.toggle(
