@@ -1,5 +1,7 @@
 gsap.registerPlugin(ScrollTrigger);
 
+const camera = { theta: 0 };
+
 gsap.to("#sword", {
   scrollTrigger: {
     trigger: "#sword",
