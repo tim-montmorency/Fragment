@@ -61,7 +61,3 @@ h1 {
   margin: 0 0 1rem;
   font-size: 2.5rem;
 }
-
-main[data-barba-namespace="jeu"] h1 {
-  color: #7ee787;
-}
