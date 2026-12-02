@@ -1,32 +1,28 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Barba</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.7.50/daisyui.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5/dist/index.global.min.js"></script>
   <link rel="stylesheet" href="style.css">
 </head>
-<body data-barba="wrapper">
-  <header>
-    <nav>
-      <a href="index.html" data-navlink="accueil">Accueil</a>
-      <a href="jeu.html" data-navlink="jeu" class="actif">Le jeu</a>
+<body data-barba="wrapper" class="min-h-screen">
+  <header class="navbar justify-between bg-base-200 px-4">
+    <nav class="tabs tabs-box">
+      <a href="index.html" data-navlink="accueil" class="tab">Accueil</a>
+      <a href="jeu.html" data-navlink="jeu" class="tab tab-active">Le jeu</a>
     </nav>
-    <button id="bouton-son">▶ Musique</button>
+    <button id="bouton-son" class="btn btn-primary">▶ Musique</button>
     <!-- Musique : « Medieval Folk Loop » par melodyayresgriffiths, Pixabay
          https://pixabay.com/music/folk-medieval-folk-loop-instrumental-flute-guitar-piano-148606/ -->
-    <audio
-      id="musique"
-      src="/Fragment/assets/musique-medievale.mp3"
-      loop
-    ></audio>
+    <audio id="musique" src="/Fragment/assets/musique-medievale.mp3" loop></audio>
   </header>
 
-  <!-- LE conteneur : seul ce bloc est remplacé -->
-  <main data-barba="container" data-barba-namespace="jeu">
-    <h1>Le jeu</h1>
-    <p>Seul le contenu du <code>&lt;main&gt;</code> a changé.</p>
-    <p>Le header, le bouton et la balise <code>&lt;audio&gt;</code> sont restés en place.</p>
+  <main data-barba="container" data-barba-namespace="jeu" class="grid place-content-center gap-4 min-h-[70vh] p-8 text-center">
+    <h1 class="text-4xl font-bold text-success">Le jeu</h1>
+    <p>Seul le contenu du <code>&lt;main&gt;</code> a changé : la musique continue.</p>
   </main>
 
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>

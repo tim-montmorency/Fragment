@@ -38,7 +38,7 @@ barba.init({
       after(data) {
         document.querySelectorAll("nav a").forEach((lien) => {
           lien.classList.toggle(
-            "actif",
+            "tab-active",
             lien.dataset.navlink === data.next.namespace,
           );
         });
