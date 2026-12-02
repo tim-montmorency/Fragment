@@ -7,16 +7,19 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body data-barba="wrapper">
-
-  <!-- HORS du conteneur : reste en place d'une page à l'autre -->
   <header>
     <nav>
-      <a href="index.html" data-lien="accueil">Accueil</a>
-      <a href="jeu.html" data-lien="jeu" class="actif">Le jeu</a>
+      <a href="index.html" data-navlink="accueil">Accueil</a>
+      <a href="jeu.html" data-navlink="jeu" class="actif">Le jeu</a>
     </nav>
     <button id="bouton-son">▶ Musique</button>
-    <span id="temps">0:00</span>
-    <audio id="musique" src="/Fragment/assets/melodyayresgriffiths-medieval-folk-loop-instrumental-flute-guitar-piano-148606.mp3" loop></audio>
+    <!-- Musique : « Medieval Folk Loop » par melodyayresgriffiths, Pixabay
+         https://pixabay.com/music/folk-medieval-folk-loop-instrumental-flute-guitar-piano-148606/ -->
+    <audio
+      id="musique"
+      src="/Fragment/assets/musique-medievale.mp3"
+      loop
+    ></audio>
   </header>
 
   <!-- LE conteneur : seul ce bloc est remplacé -->
