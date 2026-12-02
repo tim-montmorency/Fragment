@@ -5,7 +5,7 @@ const camera = { theta: 0 };
 
 gsap.to(camera, {
   theta: 360,
-  duration: 6,
+  // duration: 6,
   ease: "none",
   repeat: -1,
   onUpdate: () => {
