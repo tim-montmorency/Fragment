@@ -10,6 +10,16 @@
       "modifie": "2026-12-02"
     },
     {
+      "nom": "model-viewer-gsap",
+      "titre": "<model-viewer> + GSAP",
+      "tags": [
+        "web3",
+        "model-viewer",
+        "gsap"
+      ],
+      "modifie": "2026-12-02"
+    },
+    {
       "nom": "localstorage",
       "titre": "Localstorage",
       "tags": [
