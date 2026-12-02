@@ -3,7 +3,7 @@ gsap.registerPlugin(ScrollTrigger);
 const monEpee = document.querySelector("#sword");
 const camera = { theta: 0 };
 
-gsap.to(monEpee, {
+gsap.to(camera, {
   theta: 360,
   duration: 6,
   ease: "none",
