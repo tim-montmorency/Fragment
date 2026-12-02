@@ -11,7 +11,6 @@ gsap.to(monEpee, {
   onUpdate: () => {
     monEpee.cameraOrbit = `${camera.theta}deg 75deg 105%`;
   },
-
   scrollTrigger: {
     trigger: monEpee,
     start: "top top",
