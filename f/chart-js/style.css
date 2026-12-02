@@ -4,3 +4,8 @@ body {
   width: 100vw;
   background-color: #0d1117;
 }
+
+canvas {
+  width: 66vw;
+  height: 66vh;
+}
