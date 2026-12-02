@@ -7,7 +7,7 @@ gsap.to(camera, {
   theta: 360,
   // duration: 6,
   ease: "none",
-  repeat: -1,
+
   onUpdate: () => {
     monEpee.cameraOrbit = `${camera.theta}deg 75deg 105%`;
   },
