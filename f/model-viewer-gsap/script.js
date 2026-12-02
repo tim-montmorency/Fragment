@@ -1,8 +1,9 @@
 gsap.registerPlugin(ScrollTrigger);
 
+const monEpee = document.querySelector("#sword");
 const camera = { theta: 0 };
 
-gsap.to("#sword", {
+gsap.to(monEpee, {
   theta: 360,
   duration: 6,
   ease: "none",
@@ -12,7 +13,7 @@ gsap.to("#sword", {
   },
 
   scrollTrigger: {
-    trigger: "#sword",
+    trigger: monEpee,
     start: "top top",
     // end: "+=1000",
     pin: true,
