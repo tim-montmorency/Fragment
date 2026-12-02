@@ -39,7 +39,7 @@ barba.init({
         document.querySelectorAll("nav a").forEach((lien) => {
           lien.classList.toggle(
             "actif",
-            lien.dataset.lien === data.next.namespace,
+            lien.dataset.navlink === data.next.namespace,
           );
         });
       },
