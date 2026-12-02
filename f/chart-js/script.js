@@ -11,6 +11,7 @@ new Chart(ctx, {
   },
   options: {
     responsive: true,
+    maintainAspectRatio: false,
     plugins: {
       title: { display: true, text: "Les classes du jeu" },
     },
