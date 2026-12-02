@@ -9,7 +9,7 @@ gsap.to(monEpee, {
   ease: "none",
   repeat: -1,
   onUpdate: () => {
-    vitrine.cameraOrbit = `${camera.theta}deg 75deg 105%`;
+    monEpee.cameraOrbit = `${camera.theta}deg 75deg 105%`;
   },
 
   scrollTrigger: {
