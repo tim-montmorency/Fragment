@@ -2,3 +2,9 @@ body {
   margin: 0;
   font-family: system-ui, sans-serif;
 }
+
+model-viewer {
+  width: 100%;
+  height: 100vh;
+  background-color: #eee;
+}
