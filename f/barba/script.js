@@ -26,6 +26,7 @@ barba.init({
 
       // 2. La nouvelle page apparaît
       enter(data) {
+        data.current.container.remove(); // retire l'ancienne page (sinon elle pousse la nouvelle vers le bas)
         window.scrollTo(0, 0);
         return gsap.from(data.next.container, {
           opacity: 0,
