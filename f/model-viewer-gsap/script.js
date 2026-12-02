@@ -1,3 +1,12 @@
 gsap.registerPlugin(ScrollTrigger);
 
-gsap.to(".boite", { left: "25%", duration: 1 });
+gsap.to("#sword", {
+  scrollTrigger: {
+    trigger: ".scene",
+    start: "top top",
+    end: "+=1000",
+    pin: true,
+    scrub: true,
+    snap: "labels", // s'aimante à l'étiquette la plus proche
+  },
+});
