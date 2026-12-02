@@ -16,12 +16,17 @@ if (location.protocol === "about:") {
     };
   }
 
-  document.addEventListener("click", (e) => {
-    const lien = e.target.closest("a[href]");
-    if (!lien || lien.target || e.metaKey || e.ctrlKey || e.shiftKey) return;
-    if (new URL(lien.href).origin !== new URL(document.baseURI).origin) return;
-    e.preventDefault();
-    e.stopPropagation();
-    barba.go(lien.href);
-  }, true);
+  document.addEventListener(
+    "click",
+    (e) => {
+      const lien = e.target.closest("a[href]");
+      if (!lien || lien.target || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      if (new URL(lien.href).origin !== new URL(document.baseURI).origin)
+        return;
+      e.preventDefault();
+      e.stopPropagation();
+      barba.go(lien.href);
+    },
+    true,
+  );
 }

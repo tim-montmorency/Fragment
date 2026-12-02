@@ -1,6 +1,5 @@
 const musique = document.querySelector("#musique");
 const boutonSon = document.querySelector("#bouton-son");
-const temps = document.querySelector("#temps");
 
 // Bouton Musique / Pause
 boutonSon.addEventListener("click", () => {
@@ -13,30 +12,37 @@ boutonSon.addEventListener("click", () => {
   }
 });
 
-// Compteur de temps de la musique
-musique.addEventListener("timeupdate", () => {
-  const s = Math.floor(musique.currentTime);
-  temps.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
-});
-
 barba.init({
-  transitions: [{
-    // 1. La page actuelle s'efface
-    leave(data) {
-      return gsap.to(data.current.container, { opacity: 0, y: -20, duration: 0.4 });
-    },
+  transitions: [
+    {
+      // 1. La page actuelle s'efface
+      leave(data) {
+        return gsap.to(data.current.container, {
+          opacity: 0,
+          y: -20,
+          duration: 0.4,
+        });
+      },
 
-    // 2. La nouvelle page apparaît
-    enter(data) {
-      window.scrollTo(0, 0);
-      return gsap.from(data.next.container, { opacity: 0, y: 20, duration: 0.4 });
-    },
+      // 2. La nouvelle page apparaît
+      enter(data) {
+        window.scrollTo(0, 0);
+        return gsap.from(data.next.container, {
+          opacity: 0,
+          y: 20,
+          duration: 0.4,
+        });
+      },
 
-    // 3. Mettre à jour le lien actif de la navbar
-    after(data) {
-      document.querySelectorAll("nav a").forEach((lien) => {
-        lien.classList.toggle("actif", lien.dataset.lien === data.next.namespace);
-      });
+      // 3. Mettre à jour le lien actif de la navbar
+      after(data) {
+        document.querySelectorAll("nav a").forEach((lien) => {
+          lien.classList.toggle(
+            "actif",
+            lien.dataset.lien === data.next.namespace,
+          );
+        });
+      },
     },
-  }],
+  ],
 });
