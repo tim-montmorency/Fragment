@@ -5,6 +5,10 @@ body {
   background-color: #0d1117;
 }
 
+h1 {
+  font-size: 4rem;
+}
+
 model-viewer {
   width: 100vw;
   height: 100vh;
