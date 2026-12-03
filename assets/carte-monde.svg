@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <radialGradient id="mer" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#3b6b7a"/>
+      <stop offset="100%" stop-color="#1d3b47"/>
+    </radialGradient>
+    <pattern id="vagues" width="80" height="40" patternUnits="userSpaceOnUse">
+      <path d="M5 25 q10 -8 20 0 t20 0" fill="none" stroke="#5f8f9c" stroke-width="2" opacity="0.5"/>
+    </pattern>
+    <filter id="ombre"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0b1a20" flood-opacity="0.6"/></filter>
+  </defs>
+
+  <!-- Mer -->
+  <rect width="1600" height="1000" fill="url(#mer)"/>
+  <rect width="1600" height="1000" fill="url(#vagues)"/>
+
+  <!-- Grande île (ouest) -->
+  <path filter="url(#ombre)" fill="#c9b27c" stroke="#7a6433" stroke-width="4"
+    d="M140 180 C220 90 420 70 560 120 C700 170 780 260 760 380 C745 470 820 520 780 620
+       C740 720 600 760 470 740 C360 725 300 800 210 760 C110 715 90 600 120 500
+       C140 430 70 380 80 300 C88 240 110 210 140 180 Z"/>
+  <!-- Prairies -->
+  <path fill="#9fae66" opacity="0.8"
+    d="M200 470 C280 430 420 450 520 500 C620 550 700 560 730 620 C680 700 560 720 460 700
+       C360 690 300 740 230 700 C170 660 160 540 200 470 Z"/>
+
+  <!-- Forêt brumeuse (nord-ouest) -->
+  <g fill="#3f6b3a" stroke="#253f22" stroke-width="2">
+    <circle cx="260" cy="230" r="34"/><circle cx="310" cy="200" r="30"/><circle cx="360" cy="235" r="36"/>
+    <circle cx="300" cy="275" r="32"/><circle cx="410" cy="200" r="28"/><circle cx="440" cy="260" r="34"/>
+    <circle cx="380" cy="300" r="30"/><circle cx="230" cy="300" r="28"/><circle cx="480" cy="215" r="26"/>
+    <circle cx="340" cy="340" r="26"/>
+  </g>
+  <g fill="#e8eef0" opacity="0.35">
+    <ellipse cx="330" cy="250" rx="190" ry="40"/>
+    <ellipse cx="380" cy="300" rx="140" ry="28"/>
+  </g>
+
+  <!-- Montagnes (est de la grande île) -->
+  <g fill="#8a7a62" stroke="#4d4231" stroke-width="3" stroke-linejoin="round">
+    <path d="M560 420 L610 320 L660 420 Z"/><path d="M620 430 L680 300 L740 430 Z"/>
+    <path d="M590 500 L640 410 L690 500 Z"/>
+  </g>
+  <g fill="#f3efe4">
+    <path d="M598 345 L610 320 L622 345 L610 340 Z"/><path d="M665 332 L680 300 L695 332 L680 326 Z"/>
+  </g>
+
+  <!-- Village / château (centre de la grande île) -->
+  <g transform="translate(430 560)" stroke="#3b2a17" stroke-width="3" stroke-linejoin="round">
+    <rect x="-40" y="-20" width="80" height="50" fill="#b48a5a"/>
+    <rect x="-55" y="-50" width="26" height="80" fill="#9c744a"/>
+    <rect x="29" y="-50" width="26" height="80" fill="#9c744a"/>
+    <path d="M-60 -50 L-42 -78 L-24 -50 Z" fill="#7d2f24"/>
+    <path d="M24 -50 L42 -78 L60 -50 Z" fill="#7d2f24"/>
+    <rect x="-10" y="5" width="20" height="25" fill="#3b2a17"/>
+  </g>
+
+  <!-- Chemin -->
+  <path d="M330 340 C360 420 400 480 430 520 C480 600 620 640 760 640 C900 640 1000 660 1120 690"
+    fill="none" stroke="#6b4f2a" stroke-width="5" stroke-dasharray="14 12" stroke-linecap="round"/>
+
+  <!-- Petite île (est) -->
+  <path filter="url(#ombre)" fill="#c9b27c" stroke="#7a6433" stroke-width="4"
+    d="M1080 240 C1160 170 1320 170 1400 230 C1480 290 1470 390 1400 430 C1330 470 1210 460 1140 420
+       C1060 375 1020 300 1080 240 Z"/>
+  <g fill="#3f6b3a" stroke="#253f22" stroke-width="2">
+    <circle cx="1200" cy="270" r="22"/><circle cx="1240" cy="250" r="20"/><circle cx="1330" cy="290" r="24"/>
+  </g>
+  <!-- Phare -->
+  <g transform="translate(1380 360)" stroke="#3b2a17" stroke-width="3">
+    <path d="M-14 30 L-8 -30 L8 -30 L14 30 Z" fill="#efe6d2"/>
+    <rect x="-12" y="-44" width="24" height="14" fill="#e3b341"/>
+    <path d="M-14 -44 L0 -58 L14 -44 Z" fill="#7d2f24"/>
+  </g>
+
+  <!-- Ruines englouties (sud-est, dans l'eau) -->
+  <g transform="translate(1200 700)" opacity="0.85">
+    <ellipse cx="0" cy="10" rx="130" ry="55" fill="#2b5260" stroke="#7fb0bd" stroke-width="3" stroke-dasharray="10 8"/>
+    <g fill="#a9a08e" stroke="#4e4a40" stroke-width="3">
+      <rect x="-70" y="-30" width="18" height="50"/><rect x="-35" y="-45" width="18" height="65"/>
+      <rect x="20" y="-20" width="18" height="40"/><rect x="55" y="-38" width="18" height="58"/>
+      <path d="M-40 -45 L-12 -45 L-12 -55 L-40 -55 Z"/>
+    </g>
+  </g>
+
+  <!-- Rose des vents -->
+  <g transform="translate(1460 860)" stroke="#e8dcc0" stroke-width="2">
+    <circle r="56" fill="none" opacity="0.6"/>
+    <path d="M0 -70 L12 0 L0 70 L-12 0 Z" fill="#e8dcc0"/>
+    <path d="M-70 0 L0 -12 L70 0 L0 12 Z" fill="#e8dcc0" opacity="0.6"/>
+    <text y="-80" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#e8dcc0" stroke="none">N</text>
+  </g>
+
+  <!-- Cadre -->
+  <rect x="12" y="12" width="1576" height="976" fill="none" stroke="#e8dcc0" stroke-width="4" opacity="0.5"/>
+</svg>

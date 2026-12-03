@@ -1,6 +1,15 @@
 {
   "fragments": [
     {
+      "nom": "leaflet",
+      "titre": "Leaflet",
+      "tags": [
+        "web3",
+        "leaflet"
+      ],
+      "modifie": "2026-12-03"
+    },
+    {
       "nom": "barba",
       "titre": "Barba",
       "tags": [
