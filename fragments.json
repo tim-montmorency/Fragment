@@ -1,11 +1,12 @@
 {
   "fragments": [
     {
-      "nom": "photoswipe",
-      "titre": "PhotoSwipe",
+      "nom": "barba",
+      "titre": "Barba",
       "tags": [
         "web3",
-        "photoswipe"
+        "barba",
+        "gsap"
       ],
       "modifie": "2026-12-03"
     },
@@ -29,12 +30,11 @@
       "modifie": "2026-12-03"
     },
     {
-      "nom": "barba",
-      "titre": "Barba",
+      "nom": "photoswipe",
+      "titre": "PhotoSwipe",
       "tags": [
         "web3",
-        "barba",
-        "gsap"
+        "photoswipe"
       ],
       "modifie": "2026-12-03"
     },

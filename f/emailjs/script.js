@@ -10,10 +10,9 @@ const bouton = formulaire.querySelector("button[type='submit']");
 const retour = document.querySelector("#retour-envoi");
 
 formulaire.addEventListener("submit", (event) => {
-  event.preventDefault(); // évite le rechargement de la page
+  event.preventDefault(); // évite le rechargement de la page à la soumission du form
   bouton.disabled = true; // évite les envois en double
 
-  // [variable EmailJS] : [champ du formulaire]
   const templateParams = {
     mon_sujet: formulaire.sujet.value, // <input name="sujet">
     mon_message: formulaire.message.value, // <textarea name="message">
@@ -31,7 +30,8 @@ formulaire.addEventListener("submit", (event) => {
     .catch(() => {
       // ❌ Erreur
       retour.className = "alert alert-error";
-      retour.textContent = "Oups ! L'envoi a échoué. Veuillez réessayer plus tard.";
+      retour.textContent =
+        "Oups ! L'envoi a échoué. Veuillez réessayer plus tard.";
     })
     .finally(() => {
       bouton.disabled = false;
