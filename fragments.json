@@ -1,6 +1,25 @@
 {
   "fragments": [
     {
+      "nom": "photoswipe",
+      "titre": "PhotoSwipe",
+      "tags": [
+        "web3",
+        "photoswipe"
+      ],
+      "modifie": "2026-12-03"
+    },
+    {
+      "nom": "emailjs",
+      "titre": "EmailJS",
+      "tags": [
+        "web3",
+        "emailjs",
+        "daisyui"
+      ],
+      "modifie": "2026-12-03"
+    },
+    {
       "nom": "leaflet",
       "titre": "Leaflet",
       "tags": [

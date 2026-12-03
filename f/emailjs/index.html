@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr" data-theme="coffee">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EmailJS</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.7.50/daisyui.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@5.7.50/theme/coffee.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5/dist/index.global.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen grid place-items-center p-8">
+  <main class="w-full max-w-xl">
+    <h1 class="text-3xl font-bold mb-6">Contact</h1>
+
+    <form id="formulaire-contact" class="flex flex-col gap-4 max-w-xl">
+
+      <label class="floating-label">
+        <span>Courriel</span>
+        <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required>
+      </label>
+
+      <label class="floating-label">
+        <span>Sujet</span>
+        <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
+      </label>
+
+      <label class="floating-label">
+        <span>Message</span>
+        <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
+      </label>
+
+      <button type="submit" class="btn btn-primary">Envoyer</button>
+
+      <div id="retour-envoi" role="alert"></div>
+    </form>
+
+    <p class="mt-6 text-sm opacity-60">
+      Démo : aucun courriel n'est envoyé. Un sujet contenant « erreur » simule un échec.
+    </p>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5.0.3/dist/email.min.js"></script>
+  <script src="avant.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
