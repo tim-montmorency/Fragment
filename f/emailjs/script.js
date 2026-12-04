@@ -1,7 +1,7 @@
 const formulaire = document.querySelector("#formulaire-contact");
 
 // Initialisation
-emailjs.init({ publicKey: "VOTRE_PUBLIC_KEY" });
+emailjs.init({ publicKey: "j1sLMcu8Oro4S755r" });
 
 const SERVICE_ID = "service_xxx";
 const TEMPLATE_ID = "template_xxx";
