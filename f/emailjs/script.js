@@ -3,8 +3,8 @@ const formulaire = document.querySelector("#formulaire-contact");
 // Initialisation
 emailjs.init({ publicKey: "j1sLMcu8Oro4S755r" });
 
-const SERVICE_ID = "service_xxx";
-const TEMPLATE_ID = "template_xxx";
+const SERVICE_ID = "service_okeovuq";
+const TEMPLATE_ID = "template_nxwqk0r";
 
 const bouton = formulaire.querySelector("button[type='submit']");
 const retour = document.querySelector("#retour-envoi");
